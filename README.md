@@ -1,2 +1,2 @@
 # MoRA-World
-A world robots can practice in. Code coming soon.
+A world robots can practice in. Code coming in mid-December.
