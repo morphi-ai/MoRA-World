@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://morphi-ai.github.io/world-engine/"><img height="28" src="assets/readme/project.svg" alt="Project Page"></a>
+  <a href="https://morphi-ai.github.io/world-engine/paper/MoRA-World.pdf"><img height="28" src="assets/readme/paper.svg" alt="Paper"></a>
   <a href="#models"><img height="28" src="assets/readme/models.svg" alt="Model Zoo"></a>
   <a href="#demos"><img height="28" src="assets/readme/demos.svg" alt="Demos"></a>
   <a href="https://huggingface.co/morphi-data/MoRA-World"><img height="28" src="assets/readme/huggingface.svg" alt="Hugging Face"></a>
@@ -24,7 +25,7 @@
 
 ## <a name="news"></a>📰 News
 
-- <img src="assets/readme/code.svg" alt="Code" align="top"> &nbsp; **Dec 23, 2026** · Released [four adapters](#models) on Hugging Face and code for [inference](#inference) and [training](docs/training.md).
+- <img src="assets/readme/code.svg" alt="Code" align="top"> &nbsp; **Dec 23, 2026** · Released the [technical report](docs/MoRA-World.pdf), [four adapters](#models) on Hugging Face, and code for [inference](#inference) and [training](docs/training.md).
 
 ## <a name="models"></a><a name="model-zoo"></a>🧩 Model Zoo
 
