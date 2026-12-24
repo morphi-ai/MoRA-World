@@ -623,7 +623,7 @@ def worker(args):
     publish("complete")
 
 
-def finalize(args):
+def finalize(args, *, write_training_config=True):
     import numpy as np
 
     from mora_world.data.preparation.h3_metadata_compact import compact
@@ -728,14 +728,15 @@ def finalize(args):
         if worker_proof is not None:
             ready["worker_validation_proof"] = worker_proof
         atomic_json(out.with_suffix(".window_conditions_ready.json"), ready)
-        cfg = p["config"]
-        cfg.setdefault("stage2", {})["require_window_conditions_v2"] = True
-        cfg["stage2"]["metadata"] = str(out)
-        import yaml
+        if write_training_config:
+            cfg = p["config"]
+            cfg.setdefault("stage2", {})["require_window_conditions_v2"] = True
+            cfg["stage2"]["metadata"] = str(out)
+            import yaml
 
-        (out.parent / "train_window_conditions.yaml").write_text(
-            yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True)
-        )
+            (out.parent / "train_window_conditions.yaml").write_text(
+                yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True)
+            )
         update_progress("publish_full_ready", 1, 1)
         print("READY", out, total, flush=True)
     finally:

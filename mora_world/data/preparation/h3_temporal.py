@@ -154,8 +154,8 @@ def terminal_contains_window(terminal: list[int], start: int, end: int) -> bool:
 
 def metadata_window_latent_slice(record: dict[str, Any], num_frames: int) -> tuple[int, int]:
     requested = int(num_frames)
-    if requested < 5 or requested % 17 != 5:
-        raise ValueError(f"num_frames_must_be_17n_plus_5:{requested}")
+    if requested < 5 or requested % 17 not in (0, 5):
+        raise ValueError(f"num_frames_must_be_17n_or_17n_plus_5:{requested}")
     # Stage-2 output carries two coordinate systems.  ``start_id/end_id`` are
     # absolute source-video coordinates used by Action/Camera/Action Map,
     # while ``h3_cache_*`` are episode-cache-local coordinates used by video.
@@ -181,7 +181,7 @@ def metadata_window_latent_slice(record: dict[str, Any], num_frames: int) -> tup
             )
             or 0
         )
-        expected_latents = h3_latent_frame_count(requested)
+        expected_latents = h3_boundary_latent_index(requested)
         if source_end - source_start != requested:
             raise ValueError("training_source_window_length_mismatch")
         if cache_end - cache_start != requested:
@@ -193,7 +193,8 @@ def metadata_window_latent_slice(record: dict[str, Any], num_frames: int) -> tup
         expected_start = (cache_start // 17) * 5
         if latent_start != expected_start or latent_end - latent_start != expected_latents:
             raise ValueError("training_latent_window_mismatch")
-        if latent_end > h3_latent_frame_count(cache_frames):
+        cache_latents = h3_boundary_latent_index(cache_frames)
+        if cache_frames % 17 not in (0, 5) or cache_latents is None or latent_end > cache_latents:
             raise ValueError("training_latent_window_out_of_range")
         return latent_start, latent_end
 

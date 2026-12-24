@@ -72,7 +72,7 @@ python run.py --help
 <summary>Check the installation on CPU</summary>
 
 ```bash
-python -B -m unittest -v tests.test_reference tests.test_conv3d tests.test_training_layout
+python -B -m unittest discover -s tests -v
 ```
 
 </details>
@@ -91,9 +91,40 @@ hf download morphi-data/MoRA-World --local-dir ../models \
 
 For RGB action maps, follow the [Action Map download and inference guide](docs/inference.md#conv3d).
 
+### Prepare your clips
+
+Use one directory per synchronized clip. The [input guide](docs/preparation.md) describes the camera and robot coordinates, tool offsets and [standalone action map renderer](docs/preparation.md#render-an-action-map-on-cpu).
+
+| Profile | Frames | Files in the input directory |
+| --- | ---: | --- |
+| Reference | 158 | `video.mp4`, `camera.npz`, `prompt.txt`, `action.npy`, `reference_render.mp4` |
+| Conv3D | 153 | `video.mp4`, `camera.npz`, `prompt.txt`, `eef.npy` with absolute gripper poses |
+
+For raw clips, download the H3 preprocessing components once. Skip this step if you already have a complete prepared clip list and its caches.
+
+```bash
+hf download MiniMaxAI/MiniMax-H3 --local-dir ../models/MiniMax-H3 \
+  --include 'FL2VA/video_vae/source/model.safetensors' 'FL2VA/audio_vae/model.safetensors' \
+            'FL2VA/text_encoder/*' 'FL2VA/processor/*' LICENSE
+```
+
+Run the command for your profile on one GPU. The tool builds the video and silent audio caches, encodes the first frame and prompt, writes the indices and reads each result back through the inference loader.
+
+```bash
+# Reference with a synchronized 3D render
+python -m mora_world.data.preparation.prepare --profile reference \
+  --input ../data/reference --output ../data/clips.jsonl
+
+# Conv3D with the marker at the recorded tool origin
+python -m mora_world.data.preparation.prepare --profile conv3d \
+  --input ../data/conv3d --output ../data/clips-153.jsonl
+```
+
+Conv3D renders sparse RGB gripper markers and derives delta actions from `eef.npy`. For the AgiBot wrist convention, add `--tool-offset 0.14308 0 0`. Keep the source directories and generated cache folders in place. Continue with [Conv3D inference](docs/inference.md#conv3d) or run Reference below.
+
 ### Generate a video
 
-Prepare [158-frame clips](docs/training.md#video-clips) in `../data/clips.jsonl`. Run **Reference BI** on the first clip using GPU 0.
+Run **Reference BI** on the first clip using GPU 0.
 
 ```bash
 python run.py bi infer --config ../models/reference/inference.json \

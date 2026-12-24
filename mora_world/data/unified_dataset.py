@@ -652,7 +652,7 @@ class UnifiedRobotDataset(Dataset):
         cam_path = record.get("camera")
         target_hw = (self.height, self.width)
         source = str(record.get("source", ""))
-        intrinsic_source_hw = self.intrinsic_source_hw_by_source.get(source, source_hw)
+        intrinsic_source_hw = self.intrinsic_source_hw_by_source.get(source, record.get("source_hw", source_hw))
         # force_default_fov: 强制用默认 x_fov/xi, 忽略 metadata 顶层 / npz x_fov 字段 / intrinsic 计算。
         if self.force_default_fov:
             x_fov = self.default_x_fov

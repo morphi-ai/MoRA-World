@@ -22,7 +22,7 @@ The examples below use the repository profile, which matches the downloaded BI a
 
 Set `base_transformer` to the FL2VA transformer directory and `model_base` to the directory containing `MiniMax-H3/` for video decoding. Point `bi`, `dmd` or `ar` to the corresponding manifest. Each export contains its own camera LoRA and condition adapter.
 
-Set `metadata` to a [prepared single-view clip list](training.md#video-clips) with RGB action maps, actions and camera poses. Match `num_frames` to the clip length. The default 153 frames form nine chunks of 17 frames. Each chunk maps to five latent groups covering 1, 4, 4, 4 and 4 RGB frames. For a 158-frame clip, AR generates nine complete chunks and DMD also generates the final five frames.
+Use [Prepare your clips](../README.md#prepare-your-clips) to create `../data/clips-153.jsonl` from raw inputs. The [renderer](preparation.md#render-an-action-map-on-cpu) projects the grippers into the head camera. Using a full-scene Reference render as a Conv3D map can produce grid artifacts. Set `metadata` in the profile if you choose another output path. Match `num_frames` to the clip length. The default 153 frames form nine chunks of 17 frames. Each chunk maps to five latent groups covering 1, 4, 4, 4 and 4 RGB frames. For a 158-frame clip, AR generates nine complete chunks and DMD also generates the final five frames.
 
 ### Bidirectional video
 

@@ -13,5 +13,6 @@ Pillow==11.3.0
 av==16.1.0
 decord==0.6.0
 opencv-python-headless==4.10.0.84
+matplotlib==3.10.9
 tqdm==4.67.3
 diffsynth @ git+https://github.com/modelscope/DiffSynth-Studio.git@e9883843a9b646677703783bb7b118a2a5fe9ee3

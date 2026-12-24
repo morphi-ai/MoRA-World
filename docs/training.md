@@ -22,9 +22,7 @@ Pass the local bundle’s `manifest.json` to `--checkpoint`. For the published a
 
 ### Video clips
 
-For the [BI example](../README.md#generate-a-video), create one JSONL entry per 158-frame clip. Include the source video, start frame, camera poses, robot actions, action map and cached H3 video latents.
-
-Run `plan`, `worker` and `finalize` in the [preparation tool](../mora_world/data/preparation/h3_window_conditions.py) to generate prompts and first-frame anchors. Keep the indices and caches with the finalized clip list.
+Follow [Prepare your clips](../README.md#prepare-your-clips) to build a 158-frame single-view list from raw inputs. The [preparation guide](preparation.md) covers the renderer, VAE caches, prompt and anchor conditions, and index checks. For an existing episode cache, the [window tool](../mora_world/data/preparation/h3_window_conditions.py) also exposes separate `plan`, `worker` and `finalize` phases.
 
 Use the same clip list for `--metadata` below and `--cases` during BI inference.
 

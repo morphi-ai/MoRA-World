@@ -46,7 +46,7 @@ class WindowAssembler(Stage2InputAssembler):
             sample["action_map"] = action_map.astype(np.float32, copy=False)
             avails["action_map"] = avail
         if "camera" in dataset.load_keys:
-            source_hw = dataset.intrinsic_source_hw_by_source.get(sample["source"])
+            source_hw = dataset.intrinsic_source_hw_by_source.get(sample["source"], record.get("source_hw"))
             if source_hw is None:
                 raise ValueError(f"Missing configured source resolution for {sample['source']}")
             # Reuse the pose conversion/window/padding semantics. The generic
