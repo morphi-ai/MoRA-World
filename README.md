@@ -26,6 +26,7 @@
 ## <a name="news"></a>📰 News
 
 - <img src="assets/readme/code.svg" alt="Code" align="top"> &nbsp; **Dec 23, 2026** · Released the [technical report](docs/MoRA-World.pdf), [four adapters](#models) on Hugging Face, and code for [inference](#inference) and [training](docs/training.md).
+- <img src="assets/readme/blog.svg" alt="Blog" align="top"> &nbsp; **Nov 30, 2026** · Published [MoRA-World: A World Robots Can Practice In](https://morphi-ai.github.io/world-engine/) with interactive demos.
 
 ## <a name="models"></a><a name="model-zoo"></a>🧩 Model Zoo
 

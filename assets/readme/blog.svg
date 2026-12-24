@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="24" viewBox="0 0 82 24" role="img" aria-label="Blog">
+  <rect width="82" height="24" rx="12" fill="#E5EDFF"/>
+  <g transform="translate(16 5) scale(.583)" fill="none" stroke="#254E99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h5"/>
+  </g>
+  <text x="36" y="16.5" fill="#254E99" font-family="Arial, sans-serif" font-weight="bold" font-size="13">Blog</text>
+</svg>
