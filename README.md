@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://morphi-ai.github.io/world-engine/"><img height="28" src="assets/readme/project.svg" alt="Project Page"></a>
-  <a href="https://morphi-ai.github.io/world-engine/paper/MoRA-World.pdf"><img height="28" src="assets/readme/paper.svg" alt="Paper"></a>
+  <a href="https://morphi-ai.github.io/world-engine/paper/MoRA-World.pdf"><img height="28" src="assets/readme/paper.svg" alt="Technical Report"></a>
   <a href="#models"><img height="28" src="assets/readme/models.svg" alt="Model Zoo"></a>
   <a href="#demos"><img height="28" src="assets/readme/demos.svg" alt="Demos"></a>
   <a href="https://huggingface.co/morphi-data/MoRA-World"><img height="28" src="assets/readme/huggingface.svg" alt="Hugging Face"></a>
