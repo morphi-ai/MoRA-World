@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="32" viewBox="0 0 98 32" role="img" aria-label="Demos">
+  <rect width="98" height="32" rx="9" fill="#A73961"/>
+  <g transform="translate(13 8) scale(.667)" color="#fff" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="5" width="20" height="14" rx="4"/><path fill="currentColor" stroke="none" d="M10 8.5v7l6-3.5z"/>
+  </g>
+  <text x="37" y="21" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Demos</text>
+</svg>

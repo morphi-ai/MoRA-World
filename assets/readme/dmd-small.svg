@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="54" viewBox="0 0 122 54" role="img" aria-label="MoRA-World DMD">
+  <rect width="122" height="54" rx="12" fill="#DDF8F0"/>
+  <g transform="translate(9 9) scale(.8)" stroke="#006D5B" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M25 3 7 25h13l-2 16 19-23H24z"/></g>
+  <g fill="#006D5B" font-family="Arial, sans-serif">
+    <text x="80" y="35" font-size="23" font-weight="bold" text-anchor="middle">DMD</text>
+  </g>
+</svg>

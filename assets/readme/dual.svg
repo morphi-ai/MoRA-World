@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="24" viewBox="0 0 105 24" role="img" aria-label="Dual arms">
+  <rect width="105" height="24" rx="12" fill="#EEE4FF"/>
+  <g transform="translate(10 5) scale(.583)" color="#6236AE" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 20h6M4 20V9l4-4 3 3-3 3m-2-2 3 3M23 20h-6m3 0V9l-4-4-3 3 3 3m2-2-3 3"/>
+  </g>
+  <text x="30" y="16.5" fill="#6236AE" font-family="Arial, sans-serif" font-weight="bold" font-size="13">Dual arms</text>
+</svg>

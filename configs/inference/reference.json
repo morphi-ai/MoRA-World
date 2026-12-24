@@ -1,0 +1,6 @@
+{
+  "action_map": "reference",
+  "bi": "../models/bi/manifest.json",
+  "ar": "../models/ar/manifest.json",
+  "dmd": "../models/dmd/manifest.json"
+}

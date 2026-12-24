@@ -1,0 +1,10 @@
+{
+  "action_map": "conv3d",
+  "model_base": "../models",
+  "base_transformer": "../models/MiniMax-H3/FL2VA/transformer",
+  "bi": "../models/conv3d/bi/manifest.json",
+  "ar": "../models/conv3d/ar/manifest.json",
+  "dmd": "../models/conv3d/dmd/manifest.json",
+  "metadata": "../data/clips-153.jsonl",
+  "num_frames": 153
+}

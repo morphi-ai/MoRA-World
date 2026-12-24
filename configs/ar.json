@@ -1,0 +1,276 @@
+{
+  "action_map_mode": "full",
+  "action_mode": "full",
+  "ar": {
+    "audio_sigma_shift": 3.0,
+    "chunk_independent_times": true,
+    "chunk_size": 5,
+    "chunk_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      2
+    ],
+    "clean_history": "all_past",
+    "clean_history_time": 1.0,
+    "loss_weighting": "per_latent_element_same_as_bi",
+    "objective": "ref2va_tf_fm_158f_47latent_w6_v1",
+    "reference_visibility": "causal_through_current_chunk",
+    "supervised_latents": 47,
+    "window_chunks": 6
+  },
+  "camera_mode": "full",
+  "conditions": {
+    "action": "adaln_default",
+    "action_map": "actionmap_reference",
+    "camera": "h3_prope"
+  },
+  "data": {
+    "action_mean": 0.0,
+    "action_std": [
+      0.003170918713475,
+      0.003170918713475,
+      0.003170918713475,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.003170918713475,
+      0.003170918713475,
+      0.003170918713475,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "default_x_fov": 90.0,
+    "default_xi": 0.0,
+    "force_default_fov": false,
+    "intrinsic_source_hw_by_source": {
+      "AgiBotWorld2025": [
+        480,
+        640
+      ],
+      "agibot2026": [
+        400,
+        640
+      ],
+      "behavior1k_2026_challenge_demos": [
+        720,
+        720
+      ],
+      "egodex": [
+        1080,
+        1920
+      ],
+      "egoverse": [
+        480,
+        640
+      ],
+      "galaxea": [
+        720,
+        1280
+      ],
+      "interndata_a1": [
+        360,
+        640
+      ],
+      "maniparena_mobile": [
+        480,
+        640
+      ],
+      "robochallenge_v2": [
+        480,
+        640
+      ]
+    },
+    "prompt_input_contract": {
+      "mode": "window_real_text",
+      "schema": "h3_defaultprompt_switch_v1"
+    },
+    "strict_action_map_resize_mode": true,
+    "strict_action_map_source_size": false
+  },
+  "inference": {
+    "audio_output_policy": "drop",
+    "condition_mode": "full",
+    "decode_tile_overlap": 64,
+    "decode_tile_size": 256,
+    "decode_tiled": true,
+    "fps": 24,
+    "schedule_points": 30,
+    "seed": 42
+  },
+  "memory": {
+    "adaptation": "shared_camera",
+    "dropout": 0.1,
+    "error_replay": {
+      "capacity_per_bin": 8,
+      "clean_probability": 0.5,
+      "enabled": true,
+      "grid_points": 30,
+      "history_blocks": 1,
+      "history_probability": 0.9,
+      "intensity_max": 1.0,
+      "intensity_min": 0.5,
+      "latent_probability": 0.9,
+      "max_bytes": 268435456,
+      "max_error_rms": 2.0,
+      "mode": "full",
+      "noise_probability": 0.01,
+      "replacement": "fifo",
+      "seed": 2026121017,
+      "video_shift": 12.0,
+      "warmup_updates": 50
+    },
+    "generated_writeback_training": false,
+    "history_policy": "recent5",
+    "initialization": "Initialize shared memory from the bidirectional model",
+    "initialization_stage": "bi_to_ar_shared_memory",
+    "min_overlap": 0.05,
+    "multiview_retrieval": "head_frustum_selects_synchronized_three_view_latent_slices",
+    "objective": "ref2va_memory_w6_m5_single_target_fm_v1",
+    "parent_checkpoint": "../models/bi/manifest.json",
+    "policy": "fov_time",
+    "read_k": 5,
+    "startup_probability": 0.2,
+    "temporal_rope": -1,
+    "time_tau": 30.0,
+    "time_weight": 0.05,
+    "training_method": "SVI-style residual recycling; one-target H3 FM; observed long-term Memory unchanged"
+  },
+  "model": {
+    "action_adaln_default": {
+      "rank": 256
+    },
+    "height": 480,
+    "model_base": "../models",
+    "model_id": "MiniMax/MiniMax-H3",
+    "num_frames": 158,
+    "width": 832
+  },
+  "sampling": {
+    "seed": 2026121002,
+    "reference_policy": "all_47_latent_groups"
+  },
+  "backbone": {
+    "anchor_profile": "window_v2_ready_anchor_no_second_augmentation",
+    "base_transformer": "../models/MiniMax-H3/Ref2VA/transformer",
+    "ema_checkpoint": "../models/SolarWM-H3-33B/stage0p5/ema.pt",
+    "ema_step": 10500,
+    "equivalent_solar_base": "../models/SolarWM-H3-33B/base/transformer",
+    "freeze_base": true,
+    "freeze_lora": false,
+    "lora_alpha": 384,
+    "lora_rank": 384,
+    "stage": "stage0p5",
+    "upstream_commit": "ce1da4e7705391eda8eeda6016c0fd3f614b975e"
+  },
+  "stage2": {
+    "cache_modalities": [
+      "video",
+      "text"
+    ],
+    "magpie": {
+      "action_valid": false,
+      "camera_valid": false,
+      "manifest": "../data/magpie_windows.jsonl",
+      "manifest_sha256": null,
+      "reference_policy": "all_47_latents",
+      "root": "../data/magpie",
+      "silence": "../data/silence.safetensors"
+    },
+    "metadata": "../data/clips.jsonl",
+    "multiview": {
+      "cache": "../data/white_conditions",
+      "candidates": "../data/white_candidates.jsonl",
+      "preparation_root": "../data",
+      "prompt_index": "../data/white_prompt_index.json",
+      "prompt_metadata": "../data/head_prompts.jsonl",
+      "reference_policy": "all_47_latent_groups"
+    },
+    "require_window_conditions_v2": true,
+    "revisit": {
+      "cache_checksum": "sha256_every_load",
+      "camera_only_policy": "zero_actions_validity0_and_neutral_RGB50_dense_reference",
+      "latent_frames": 40,
+      "memory_bank_policy": "observed_before_first_return_target; raw_pose_and_pixel_K_retrieval",
+      "metadata": "../data/qualified_revisits.jsonl",
+      "metadata_sha256": null,
+      "reference_policy": "all_40_latent_groups",
+      "sample_policy": "each_qualified_clip_once",
+      "source_RGB_frames": 136,
+      "startup_probability": 0,
+      "target_blocks": [
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "training": {
+    "allow_reference_density_migration": false,
+    "attention_inner_checkpoint": true,
+    "auto_resume": true,
+    "cache_time_projection": true,
+    "cuda_cache_trim_gib": 1.0,
+    "cuda_memory_fraction": 0.94,
+    "ema": {
+      "decay": 0.999,
+      "device": "cpu",
+      "dtype": "float32",
+      "enabled": true,
+      "sharded": true,
+      "start_step": 0,
+      "trainable_only": true,
+      "update_every_steps": 1
+    },
+    "gc_per_target": false,
+    "gradient_accumulation_steps": 3,
+    "group_action_rows": true,
+    "initialization_mode": "weights",
+    "learning_rate": 2e-06,
+    "lr_warmup": {
+      "start_lr": 1e-07,
+      "updates": 20
+    },
+    "max_epochs": 1,
+    "max_steps": null,
+    "max_steps_limit": null,
+    "nccl_buffsize_bytes": 1048576,
+    "nccl_max_channels": 8,
+    "offload_optimizer": true,
+    "offload_param": false,
+    "output_dir": "../outputs/ar",
+    "prefetch_fold": true,
+    "prefetch_multiview": true,
+    "progress_every_steps": 10,
+    "resume_checkpoint": null,
+    "save_ckpt_steps": 100,
+    "save_deepspeed_checkpoint": true,
+    "seed": 2026121002,
+    "sequence_parallel_size": 2,
+    "sources": "all",
+    "train_scope": "condition_adapter+camera",
+    "trim_per_target": false,
+    "use_gradient_checkpointing": true,
+    "use_gradient_checkpointing_offload": false,
+    "validate_parameter_updates": false,
+    "weight_decay": 0.01
+  },
+  "wandb": {
+    "enabled": false
+  }
+}

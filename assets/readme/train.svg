@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="32" viewBox="0 0 103 32" role="img" aria-label="Training">
+  <rect width="103" height="32" rx="9" fill="#A34911"/>
+  <g transform="translate(13 8) scale(.667)" color="#fff" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 6C10 4 6 4 2 4v15c4 0 8 0 10 2 2-2 6-2 10-2V4c-4 0-8 0-10 2v15"/>
+  </g>
+  <text x="37" y="21" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Training</text>
+</svg>

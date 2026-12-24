@@ -1,0 +1,32 @@
+MoRA-World
+
+Original MoRA-World source code is licensed under the Apache License,
+Version 2.0. See LICENSE. This grant does not extend to model weights,
+third-party datasets or demo media.
+
+SolarWM
+Copyright 2026 SolarWM Contributors
+https://github.com/Junchao-cs/SolarWM
+The camera constants in mora_world/vendor/prope/camera.py were extracted
+from SolarWM. The accompanying torch_prope.py is SolarWM's implementation
+of PRoPE. See licenses/SolarWM-NOTICE.txt for the upstream notice.
+
+PRoPE
+Copyright (c) Authors of "Cameras as Relative Positional Encoding"
+https://github.com/liruilong940607/prope
+The camera operator carries Apache-2.0 AND MIT terms. The MIT notice is
+reproduced in licenses/PRoPE-MIT.txt.
+
+DiffSynth-Studio
+https://github.com/modelscope/DiffSynth-Studio
+mora_world/models/dit.py adapts the MiniMax H3 transformer implementation
+from DiffSynth-Studio under Apache-2.0.
+
+Stable Video Infinity
+Copyright (c) 2025 VITA lab at EPFL
+https://github.com/vita-epfl/Stable-Video-Infinity
+Reference for autoregressive error recycling. See licenses/SVI-MIT.txt.
+
+MiniMax H3
+MiniMax H3 is licensed under the MiniMax H3 Community License Agreement, Copyright © 2026 MiniMax. All Rights Reserved.
+https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE

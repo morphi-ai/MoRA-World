@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="32" viewBox="0 0 115 32" role="img" aria-label="Quickstart">
+  <rect width="115" height="32" rx="9" fill="#00786B"/>
+  <g transform="translate(13 8) scale(.667)" color="#fff" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m4 5 7 7-7 7m9-1h8"/>
+  </g>
+  <text x="37" y="21" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Quickstart</text>
+</svg>

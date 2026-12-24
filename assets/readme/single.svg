@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="24" viewBox="0 0 109 24" role="img" aria-label="Single arm">
+  <rect width="109" height="24" rx="12" fill="#DEECFF"/>
+  <g transform="translate(10 5) scale(.583)" color="#1555AC" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 20h9m-7 0 2-6 6-3-5-5 3-3 7 7v3l-8 4-1 3m8-6 3 3m-3 1 2 3 3-3-1-2"/>
+  </g>
+  <text x="30" y="16.5" fill="#1555AC" font-family="Arial, sans-serif" font-weight="bold" font-size="13">Single arm</text>
+</svg>

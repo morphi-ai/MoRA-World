@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="24" viewBox="0 0 120 24" role="img" aria-label="Mobile robot">
+  <rect width="120" height="24" rx="12" fill="#D3F6EB"/>
+  <g transform="translate(10 5) scale(.583)" color="#006857" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="14" width="20" height="6" rx="3"/><path d="M8 14V8l5-5 5 5-2 2m-2-2 4 4M6 17h.1M18 17h.1"/>
+  </g>
+  <text x="30" y="16.5" fill="#006857" font-family="Arial, sans-serif" font-weight="bold" font-size="13">Mobile robot</text>
+</svg>

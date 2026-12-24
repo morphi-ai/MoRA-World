@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="54" viewBox="0 0 122 54" role="img" aria-label="MoRA-World BI">
+  <rect width="122" height="54" rx="12" fill="#E7F1FF"/>
+  <g transform="translate(9 9) scale(.8)" stroke="#164CA5" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="9" width="34" height="26" rx="5"/><path d="M10 4h25M10 40h25M12 22h20m-15-5-5 5 5 5m10-10 5 5-5 5"/></g>
+  <g fill="#164CA5" font-family="Arial, sans-serif">
+    <text x="80" y="35" font-size="23" font-weight="bold" text-anchor="middle">BI</text>
+  </g>
+</svg>

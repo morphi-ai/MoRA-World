@@ -1,0 +1,28 @@
+{
+  "magpie": {
+    "action_valid": false,
+    "camera_valid": false,
+    "manifest": "../data/magpie_windows.jsonl",
+    "manifest_sha256": null,
+    "reference_policy": "all_47_latents",
+    "root": "../data/magpie",
+    "silence": "../data/silence.safetensors"
+  },
+  "revisit": {
+    "cache_checksum": "sha256_every_load",
+    "camera_only_policy": "zero_actions_validity0_and_neutral_RGB50_dense_reference",
+    "latent_frames": 40,
+    "memory_bank_policy": "observed_before_first_return_target; raw_pose_and_pixel_K_retrieval",
+    "metadata": "../data/qualified_revisits.jsonl",
+    "metadata_sha256": null,
+    "reference_policy": "all_40_latent_groups",
+    "sample_policy": "each_qualified_clip_once",
+    "source_RGB_frames": 136,
+    "startup_probability": 0,
+    "target_blocks": [
+      5,
+      6,
+      7
+    ]
+  }
+}
