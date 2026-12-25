@@ -192,18 +192,13 @@ The original MoRA-World source code is licensed under the [Apache License 2.0](L
 ## <a name="citation"></a><a name="bibtex"></a>📖 BibTeX
 
 ```bibtex
-@misc{moraworld2026,
-  title        = {{MoRA-World}: A World Robots Can Practice In},
-  author       = {
-    Ye Fang and Shuai Yang and Xin Ma and Yixuan Li and
-    Dongzhou Cheng and Gengxiong Zhuang and Weizhi Xue and Taoran Yi and
-    Owen Cheng and Xingwu Zhang and Maoke Yang and Weizhi Chen and
-    Yuxi Wei and Fan Feng and Xiruo Wang and Yikai Kang and
-    Biyin Feng and Yao Li and Chufeng Tang and Jiaxing Huang and
-    Jie Gui and Wenyao Jin and Siyuan Dong and Tianwei Lin and
-    Xiaoqing Ye and Tai Wang and Qingqiu Huang and Tong Wu
-  },
-  year         = {2026},
-  url          = {https://morphi-ai.github.io/world-engine/}
+@misc{fang2026moraworldworldrobotspractice,
+  title={MoRA-World: A World Robots Can Practice In},
+  author={Ye Fang and Shuai Yang and Xin Ma and Yixuan Li and Dongzhou Cheng and Gengxiong Zhuang and Weizhi Xue and Taoran Yi and Owen Cheng and Xingwu Zhang and Maoke Yang and Weizhi Chen and Yuxi Wei and Fan Feng and Xiruo Wang and Yikai Kang and Biyin Feng and Yao Li and Chufeng Tang and Jiaxing Huang and Jie Gui and Wenyao Jin and Siyuan Dong and Tianwei Lin and Xiaoqing Ye and Tai Wang and Qingqiu Huang and Tong Wu},
+  year={2026},
+  eprint={2612.40964},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.40964},
 }
 ```
