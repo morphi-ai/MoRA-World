@@ -47,6 +47,8 @@
 
 ![A VR operator steers on the left. MoRA-World generates the driver's view on the right.](assets/demos/vr-control.webp)
 
+[Teleoperation guide](teleop/README.md) · Capture PICO controller and head motion, preview gripper poses on CPU, or export a clip for offline inference. Live video generation requires a separate streaming backend.
+
 | <img src="assets/readme/single.svg" alt="Single arm" align="middle"> | <img src="assets/readme/dual.svg" alt="Dual arms" align="middle"> | <img src="assets/readme/mobile.svg" alt="Mobile robot" align="middle"> |
 | :---: | :---: | :---: |
 | [![A gripper picks up a sunflower](assets/demos/sunflower.webp)](https://morphi-ai.github.io/world-engine/assets/embodiments/embodiments/favorites/sunflower.mp4) | [![Two arms unfold a yellow shirt](assets/demos/yellow-shirt.webp)](https://morphi-ai.github.io/world-engine/assets/embodiments/embodiments/favorites/yellow-shirt.mp4) | [![A robot opens a washing machine](assets/demos/washing-machine.webp)](https://morphi-ai.github.io/world-engine/assets/embodiments/embodiments/favorites/washing-machine.mp4) |
